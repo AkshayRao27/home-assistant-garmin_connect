@@ -18,7 +18,7 @@
   ],
   "quality_scale": "gold",
   "requirements": [
-    "ha-garmin==0.2.1"
+    "ha-garmin @ https://github.com/AkshayRao27/ha-garmin/archive/8f2002b83be1b1202a76bf0454f80cda5ac58336.zip"
   ],
-  "version": "3.1.0"
+  "version": "3.1.0-dogs.1"
 }
