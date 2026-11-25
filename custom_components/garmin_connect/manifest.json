@@ -18,7 +18,7 @@
   ],
   "quality_scale": "gold",
   "requirements": [
-    "ha-garmin==0.2.1"
+    "ha-garmin @ https://github.com/AkshayRao27/ha-garmin/releases/download/v0.2.1-dogs.1/ha_garmin-0.2.1-py3-none-any.whl"
   ],
-  "version": "3.1.0"
+  "version": "3.1.0-dogs.1"
 }
